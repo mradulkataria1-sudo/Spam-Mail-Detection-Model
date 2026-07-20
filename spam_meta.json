@@ -1,0 +1,5 @@
+{
+  "model_name": "Logistic Regression",
+  "accuracy": 96.68,
+  "auc": 0.9837
+}
